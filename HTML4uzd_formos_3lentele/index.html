@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Exercise</title>
+
+    <style>
+      body {
+        /* font-family--nustato šriftą 
+        background-color--puslapio fonas 
+        padding--tarpas nuo kraštų */
+        font-family: Arial, sans-serif;
+        background-color: white;
+        padding: 20px;
+      }
+
+      .form-box {
+        /* nustato formos plotį (siaura forma) */
+        width: 250px;
+      }
+
+      h2 {
+        /* tarpas po antrašte */
+
+        margin-bottom: 20px;
+      }
+
+      label {
+        /*label--laukelio pavadinimo
+        display: block--kiekvienas tekstas nauj.eilutėje
+        margin-top--tarpas viršuje */
+        display: block;
+        margin-top: 10px;
+      }
+
+      /* input (įvedimo laukeliai)
+      select (pasirinkimo meniu)
+      textarea (didelis tekstas) */
+
+      input,
+      select,
+      textarea {
+        /* width: 100%--užima visą plotį
+        padding--vidinis tarpas
+        margin-top--mažas tarpas viršuje
+        box-sizing--kad dydis skaičiuotųsi tvarkingai */
+
+        width: 100%;
+        padding: 4px;
+        margin-top: 3px;
+        box-sizing: border-box;
+      }
+
+      .inline {
+        /* naudojama checkbox ir radio
+        kad jie nebūtų per visą plotį */
+        width: auto;
+      }
+
+      button {
+        /*tarpas virš mygtuko
+        vidinis tarpas (kad mygtukas didesnis)  */
+        margin-top: 10px;
+        padding: 5px 10px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="form-box">
+      <h2>Form Exercise</h2>
+
+      <form>
+        <label>Text input</label>
+        <input type="text" placeholder="Enter text..." />
+
+        <label>Password input</label>
+        <input type="password" />
+
+        <label>E-mail input</label>
+        <input type="email" />
+
+        <label>URL input</label>
+        <input type="url" />
+
+        <label>Search input</label>
+        <input type="search" />
+
+        <label>Required input</label>
+        <input type="text" required />
+
+        <!--readonly--negalima redaguoti-->
+        <label>Read-only input</label>
+        <input type="text" value="Readonly text" readonly />
+
+        <!--disabled--visiškai neaktyvus laukas-->
+        <label>Disabled input</label>
+        <input type="text" disabled />
+
+        <!--single seleckt--galima pasirinkti  variantus-->
+        <label>Single-select</label>
+        <select>
+          <option>Option 1</option>
+          <option>Option 2</option>
+        </select>
+
+        <!--select multiple--galima pasirinkti kelis variantus-->
+        <label>Multiple-select</label>
+        <select multiple>
+          <option>Option 1</option>
+          <option>Option 2</option>
+          <option>Option 3</option>
+        </select>
+
+        <label>Checkbox</label>
+        <input type="checkbox" class="inline" /> Check me
+
+        <!--checkbox--keli pasirinkimai-->
+        <label>Checkboxes</label>
+        <input type="checkbox" class="inline" /> Option A<br />
+        <input type="checkbox" class="inline" /> Option B<br />
+        <input type="checkbox" class="inline" /> Option C
+
+        <!--radio--vienas pasirinkimas-->
+        <label>Radio buttons</label>
+        <input type="radio" name="r" class="inline" /> Option A<br />
+        <input type="radio" name="r" class="inline" /> Option B<br />
+        <input type="radio" name="r" class="inline" /> Option C
+
+        <label>File input</label>
+        <input type="file" />
+
+        <!--textarea--didesnis teksto laukas-->
+        <label>Textarea</label>
+        <textarea></textarea>
+
+        <label>Date</label>
+        <input type="date" />
+
+        <label>Number input</label>
+        <input type="number" value="0" />
+
+        <!--range--slankiklis -->
+        <label>Range input</label>
+        <input type="range" />
+
+        <br />
+        <button type="submit">Save</button>
+        <button type="reset">Cancel</button>
+      </form>
+    </div>
+  </body>
+</html>

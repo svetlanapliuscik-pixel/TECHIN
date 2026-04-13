@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>About Card</title>
+
+    <!-- Icons8 (Line Awesome – paprasta naudoti) -->
+
+    <link
+      rel="stylesheet"
+      href="https://maxst.icons8.com/vue-static/landings/line-awesome/font-awesome-line-awesome/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <style>
+          body {
+        margin: 0;
+        background: white;
+        font-family: Arial, sans-serif;
+
+      }
+
+
+
+      /* Kortelė */
+
+      .card {
+        width: 320px;
+        margin: 50px auto;
+        padding: 20px;
+        text-align: center;
+        border-radius: 25px;
+        border: 6px solid #4f46e5;
+        background: linear-gradient(#4f46e5 35%, #ffffff 35%);
+
+      }
+
+      /* Avatar */
+
+      .avatar {
+        margin-top:40px;
+
+      }
+
+      .avatar img {
+        width: 190px;
+        border-radius: 50%;
+        border: 6px solid white;
+
+      }
+
+
+      /* Antraštė */
+
+      h2 {
+        color: #4f46e5;
+        font-size: 28px;
+        margin: 10px 0;
+
+      }
+
+
+      /* Tekstas */
+
+      p {
+        font-size: 14px;
+        color: #555;
+        line-height: 1.4;
+
+      }
+
+      /* Social */
+
+      .socials {
+        margin: 15px 0;
+
+      }
+
+      .socials i {
+        font-size: 18px;
+        margin: 0 5px;
+        padding: 10px;
+        border-radius: 50%;
+        color: white;
+
+      }
+
+      /* Spalvos */
+      .la-facebook-f { background: #3b5998; }
+      .la-twitter { background: #1da1f2; }
+      .la-instagram { background: #e1306c; }
+      .la-facebook-messenger { background: #6c5ce7; }
+
+
+
+      /* Skills */
+
+      .skills {
+        list-style: none;
+        padding: 0;
+        text-align: left;
+        margin: 20px 0;
+
+      }
+
+
+
+      .skills li {
+        margin: 8px 0;
+        font-size: 16px;
+
+      }
+
+      .skills i {
+        color: blue;
+        margin-right: 8px;
+
+      }
+
+      /* Mygtukai */
+
+      .buttons { margin-top: 15px;
+
+            }
+
+            .btn {
+              padding: 8px 18px;
+              border-radius: 20px;
+              border: none;
+              margin: 5px;
+              cursor: pointer;
+              background: #007bff;
+              color: white;
+              transition: 0.3s;
+            }
+            .btn:hover {
+              background: #0056b3;
+            }
+
+            .stats {
+              margin-top: 15px;
+              display: flex;
+              justify-content: space-around;
+              font-size: 14px;
+              color: #555;
+            }
+
+        display: flex;{
+          justify-content: space-between;
+
+        }
+    </style>
+  </head>
+
+  <body>
+    <div class="card">
+      <!-- Avatar -->
+
+      <div class="avatar">
+        <img src="IMG/about_me.jpg" />
+      </div>
+
+      <!-- Tekstas -->
+
+      <h2>About Me</h2>
+
+      <p>
+        I'm passionate about creating interactive websites, exploring new
+        technologies, and sharing knowledge with others.
+      </p>
+
+      <!-- Social ikonėlės -->
+
+      <div class="socials">
+        <i class="lab la-facebook-f"></i>
+
+        <i class="lab la-twitter"></i>
+
+        <i class="lab la-instagram"></i>
+
+        <i class="lab la-facebook-messenger"></i>
+      </div>
+
+      <!-- Sąrašas -->
+
+      <ul class="skills">
+        <li><i class="lar la-heart"></i> Web Design</li>
+
+        <li><i class="lar la-heart"></i> JavaScript</li>
+
+        <li><i class="las la-bolt"></i> UI/UX</li>
+      </ul>
+
+      <!-- Mygtukai -->
+
+      <div class="buttons">
+        <button class="subscribe">Subscribe</button>
+
+        <button class="contact">Contact</button>
+      </div>
+
+      <!-- Statistika -->
+
+      <div class="stats">
+        <span><i class="lar la-heart"></i> 60,4k</span>
+
+        <span><i class="lar la-comment"></i> 20k</span>
+
+        <span><i class="las la-eye"></i> 12,4k</span>
+      </div>
+    </div>
+  </body>
+</html>
+

@@ -1,0 +1,42 @@
+*
+body {
+    font-family: Arial;
+    
+}
+
+/* eilė */
+.row {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+/* bendras box stilius */
+.box {
+    flex: 1;              
+    padding: 40px 10px;
+    color: black;
+}
+
+/* spalvos */
+.purple {
+    background: purple;
+}
+
+.pink {
+    background: #e6a8b0;
+}
+
+.orange {
+    background: orange;
+}
+
+.grey {
+    background: #bfbfbf;
+}
+
+/* antraštės */
+h3 {
+    background: #6c6c8a;
+    color: black;
+    padding: 5px;
+}

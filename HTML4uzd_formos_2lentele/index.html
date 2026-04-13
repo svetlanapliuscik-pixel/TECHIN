@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forma</title>
+
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #eee;
+    }
+
+    .container {
+        width: 400px;
+        margin: 50px auto;
+        background: white;
+        padding: 20px;
+        border: 1px solid #ccc;
+    }
+
+    h2 {
+        text-align: center;
+    }
+
+    label {
+        display: block;
+        margin-top: 15px;
+        font-weight: bold;
+    }
+
+    input, select {
+        width: 100%;
+        padding: 6px;
+        margin-top: 5px;
+        box-sizing: border-box;
+    }
+
+    input[type="color"] {
+        padding: 0;
+        height: 40px;
+    }
+
+    button {
+        margin-top: 10px;
+        padding: 8px;
+        width: 100%;
+        cursor: pointer;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <h2>Užpildykite formą:</h2>
+    <p>Visi laukai privalomi.</p>
+
+    <form>
+        <label>Vardas (iš didžiosios raidės):</label>
+        <input type="text" placeholder="Vardas" required pattern="[A-ZĄČĘĖĮŠŲŪŽ][a-ząčęėįšųūž]+">
+
+        <label>Jūsų telefono numeris:</label>
+        <input type="tel" placeholder="+370-xxx-xxxxx" required pattern="\+370-\d{3}-\d{5}">
+
+        <label>El. pašto adresas:</label>
+        <input type="email" placeholder="el.p.adresas" required>
+
+        <label>Jūsų mėgstamiausios internetinės svetainės adresas:</label>
+        <input type="url" placeholder="url adresas" required>
+
+        <label>Jūsų gimimo data:</label>
+        <input type="date" required>
+
+        <label>Jūsų amžius (18-65):</label>
+        <input type="number" min="18" max="65" required>
+
+        <label>Jūsų pašto kodas:</label>
+        <input type="text" placeholder="XX-01234" required pattern="[A-Z]{2}-\d{5}">
+
+        <label>Jūsų mėgstamiausia spalva:</label>
+        <input type="color" required>
+
+        <button type="submit">Pateikti</button>
+    </form>
+</div>
+
+</body>
+</html>

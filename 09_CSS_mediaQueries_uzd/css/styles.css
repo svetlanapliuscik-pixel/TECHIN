@@ -1,0 +1,98 @@
+#container {
+  max-width: 1200px;
+  min-width: 375px;
+  margin: 15rem auto;
+  background-color: aliceblue;
+  border: 1px solid blue;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+p {
+  background-color: yellow;
+
+}
+/*  nuo 605px iki max-width */
+
+@media (min-width:605px )
+ {
+  
+  p {
+  background-color: rgb(24, 7, 202);
+
+}
+  
+  #container
+{ flex-direction: row;
+color: white;
+}
+
+
+}
+
+/* nuo 800 iki max-width */
+@media(min-width :800px) 
+{
+  p {
+  background-color: blueviolet;
+
+}
+#container
+{ flex-direction: row;
+color: white;
+}
+
+}
+  
+
+ 
+  
+
+
+
+
+
+/* 
+header,
+.footer {
+  background-color: #333;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  padding-inline: 3rem;
+}
+
+.section {
+  padding-inline: 3rem;
+}
+
+.button {
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+}
+
+.button-primary {
+  background-color: blue;
+}
+
+.button-secondary {
+  background-color: gray;
+}
+
+.card {
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 20px;
+} */
+
+
+
+
+
+
+/*  */

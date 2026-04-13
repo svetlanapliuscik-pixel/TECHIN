@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Team Members</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #eee;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 750px;
+}
+
+/* Lentelė */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    text-align: left;
+    padding: 12px;
+}
+
+tr:nth-child(even) {
+    background: #f5f5f5;
+}
+
+/* Avatar */
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+/* Vardas + username */
+.name {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.username {
+    color: gray;
+    font-size: 12px;
+}
+
+/* Status */
+.active { color: green; font-weight: bold; }
+.inactive { color: orange; }
+.offline { color: gray; }
+
+/* Tag */
+.tag {
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 12px;
+    margin-right: 5px;
+}
+
+.dev { background: #d0e7ff; }
+.qa { background: #ffd0da; }
+.design { background: #e6d6ff; }
+.marketing { background: #ffe7b3; }
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Team Members (7)</h2>
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Status</th>
+            <th>Email address</th>
+            <th>Tags</th>
+        </tr>
+
+        <tr>
+            <td>
+                <img src="IMG/james.jpg" class="avatar">
+                <div class="name">
+                    James Alexander<br>
+                    <span class="username">@james</span>
+                </div>
+            </td>
+            <td class="active">active</td>
+            <td>james@example.com</td>
+            <td>
+                <span class="tag dev">Dev</span>
+                <span class="tag qa">QA</span>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <img src="IMG/lilia.jpg" class="avatar">
+                <div class="name">
+                    Lilia Taylor<br>
+                    <span class="username">@lilia</span>
+                </div>
+            </td>
+            <td class="active">active</td>
+            <td>lilia@example.com</td>
+            <td>
+                <span class="tag design">Design</span>
+                <span class="tag marketing">Marketing</span>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <img src="IMG/drew.jpg" class="avatar">
+                <div class="name">
+                    Drew Cano<br>
+                    <span class="username">@drew</span>
+                </div>
+            </td>
+            <td class="inactive">inactive</td>
+            <td>drew@example.com</td>
+            <td>
+                <span class="tag design">Design</span>
+                <span class="tag marketing">Marketing</span>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <img src="IMG/nate.jpg" class="avatar">
+                <div class="name">
+                    Nate Conor<br>
+                    <span class="username">@nate</span>
+                </div>
+            </td>
+            <td class="offline">offline</td>
+            <td>nate@example.com</td>
+            <td>
+                <span class="tag dev">Dev</span>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <img src="IMG/melissa.jpg" class="avatar">
+                <div class="name">
+                    Melissa Brantley<br>
+                    <span class="username">@melissa</span>
+                </div>
+            </td>
+            <td class="active">active</td>
+            <td>melissa@example.com</td>
+            <td>
+                <span class="tag marketing">Marketing</span>
+            </td>
+        </tr>
+
+    </table>
+</div>
+
+</body>
+</html>
